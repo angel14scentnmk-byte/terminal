@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0f172a',
+                        card: '#1e293b',
+                        accent: '#3b82f6',
+                        sidebar: '#162032',
+                    }
+                }
+            }
+        }
+    public class Main {
+    public static int nemeh(int a, int b) {
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+        int hariu = nemeh(5, 7);
+        System.out.println("р: " + hariu);  
+    }
+}
+    public class Main {
+
+    public static int bagaToo(int a, int b) {
+        if (a < b) {
+            return a;
+        } else {
+            return b;
+        }
+    }
+
+    public static void main(String[] args) {
+        int hariu = bagaToo(5, 7);
+        System.out.println(": " + hariu); 
+    }
+}
+    
+
+    </script>
+    <style>
+        body {
+            background-color: #0f172a;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .glass {
+            background: rgba(30, 41, 59, 0.85);
+            backdrop-filter: blur(10px);
+        }
+        .glow {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.15);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-white p-4 flex">
+    <nav class="w-20 bg-sidebar flex flex-col items-center py-8 rounded-3xl mr-6 glass border border-white/5">
+        <div class="mb-10 text-2xl bg-blue-500/20 p-3 rounded-2xl">
+            <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+            </svg>
+        </div>
+        <div class="flex flex-col gap-8 flex-1 w-full">
+            <a href="#" class="flex flex-col items-center gap-1 text-white relative group">
+                <span class="absolute -left-1 w-1 h-10 bg-blue-500 rounded-r-lg"></span>
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                </svg>
+                <span class="text-[10px] font-medium tracking-wide">Weather</span>
+            </a>
+            <a href="#" class="flex flex-col items-center gap-1 text-white/50 hover:text-white transition group">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+                <span class="text-[10px] font-medium tracking-wide group-hover:text-white transition">Cities</span>
+            </a>
+            <a href="#" class="flex flex-col items-center gap-1 text-white/50 hover:text-white transition group">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                </svg>
+                <span class="text-[10px] font-medium tracking-wide group-hover:text-white transition">Map</span>
+            </a>
+            <a href="#" class="flex flex-col items-center gap-1 text-white/50 hover:text-white transition group">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span class="text-[10px] font-medium tracking-wide group-hover:text-white transition">Settings</span>
+            </a>
+        </div>
+    </nav>
+    <div class="flex-1 max-w-6xl mx-auto flex flex-col pt-2">
+        <div class="mb-6 w-full">
+            <div class="glass rounded-2xl px-5 py-3 flex items-center gap-3 glow border border-white/10">
+                <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z" />
+                </svg>
+                <input type="text" placeholder="Search for cities..." class="bg-transparent outline-none text-white placeholder-white/40 text-sm w-full" />
+            </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="lg:col-span-2 flex flex-col gap-6">
+                <div class="glass rounded-3xl p-7 glow border border-white/10 flex justify-between items-center">
+                    <div>
+                        <h1 class="text-5xl font-bold text-white">Anna</h1>
+                        <p class="text-white/50 text-sm mt-1">beautiful: 100%</p>
+                        <p class="text-7xl font-light mt-6">10000000°</p>
+                    </div>
+                    <div class="text-9xl select-none">☀️</div>
+                </div>
+                <div class="glass rounded-3xl p-6 border border-white/10 glow">
+                    <p class="text-xs font-semibold text-white/40 uppercase tracking-widest mb-5">Today's forecast</p>
+                    <div class="grid grid-cols-6 gap-3 text-center">
+                        <div class="flex flex-col items-center gap-2 bg-white/5 rounded-2xl p-3">
+                            <span class="text-xs text-white/50">6:00 AM</span>
+                            <span class="text-2xl">🌧️</span>
+                            <span class="font-semibold text-sm">2435°</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-2 bg-white/5 rounded-2xl p-3">
+                            <span class="text-xs text-white/50">9:00 AM</span>
+                            <span class="text-2xl">⛅</span>
+                            <span class="font-semibold text-sm">28°</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-2 bg-blue-500/20 border border-blue-400/30 rounded-2xl p-3">
+                            <span class="text-xs text-blue-300">12:00 PM</span>
+                            <span class="text-2xl">☀️</span>
+                            <span class="font-semibold text-sm text-blue-300">33°</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-2 bg-white/5 rounded-2xl p-3">
+                            <span class="text-xs text-white/50">3:00 PM</span>
+                            <span class="text-2xl">🌤️</span>
+                            <span class="font-semibold text-sm">34°</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-2 bg-white/5 rounded-2xl p-3">
+                            <span class="text-xs text-white/50">6:00 PM</span>
+                            <span class="text-2xl">🌤️</span>
+                            <span class="font-semibold text-sm">32°</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-2 bg-white/5 rounded-2xl p-3">
+                            <span class="text-xs text-white/50">9:00 PM</span>
+                            <span class="text-2xl">🌥️</span>
+                            <span class="font-semibold text-sm">30°</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass rounded-3xl p-6 border border-white/10 glow">
+                    <div class="flex justify-between items-center mb-5">
+                        <p class="text-xs font-semibold text-white/40 uppercase tracking-widest">Air pollution</p>
+                        <button class="bg-blue-500 hover:bg-blue-600 text-white text-xs px-4 py-1.5 rounded-full transition">See More</button>
+                    </div>
+                    <div class="grid grid-cols-2 gap-5">
+                        <div class="flex items-center gap-4 bg-white/5 rounded-2xl p-4">
+                            <div class="bg-blue-500/20 p-3 rounded-xl">
+                                <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-white/40">Real Feel</p>
+                                <p class="text-2xl font-semibold">30°</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white/5 rounded-2xl p-4">
+                            <div class="bg-blue-500/20 p-3 rounded-xl">
+                                <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 0 1 6.343 7.343M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-white/40">Wind</p>
+                                <p class="text-2xl font-semibold">0.2 <span class="text-sm font-normal text-white/60">km/h</span></p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white/5 rounded-2xl p-4">
+                            <div class="bg-blue-500/20 p-3 rounded-xl">
+                                <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10zM2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20" />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-white/40">Chance of Rain</p>
+                                <p class="text-2xl font-semibold">0%</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white/5 rounded-2xl p-4">
+                            <div class="bg-yellow-500/20 p-3 rounded-xl">
+                                <svg class="w-5 h-5 text-yellow-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="5" />
+                                    <path stroke-linecap="round" d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-white/40">UV Index</p>
+                                <p class="text-2xl font-semibold">3 <span class="text-sm font-normal text-white/60">Low</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="glass rounded-3xl p-6 border border-white/10 glow flex flex-col">
+                <p class="text-xs font-semibold text-white/40 uppercase tracking-widest mb-5">7-Day Forecast</p>
+                <div class="flex flex-col gap-3">
+                    <div class="flex items-center justify-between bg-blue-500/10 border border-blue-400/20 rounded-2xl px-4 py-3">
+                        <span class="text-sm font-semibold w-10">Today</span>
+                        <span class="text-xl mx-2">☀️</span>
+                        <span class="text-sm text-white/60 flex-1 ml-2">Sunny</span>
+                        <span class="text-sm font-semibold text-white">36° <span class="text-white/40 font-normal">/ 22°</span></span>
+                    </div>
+                    <div class="flex items-center justify-between bg-white/5 rounded-2xl px-4 py-3">
+                        <span class="text-sm font-semibold w-10">Tue</span>
+                        <span class="text-xl mx-2">☀️</span>
+                        <span class="text-sm text-white/60 flex-1 ml-2">Sunny</span>
+                        <span class="text-sm font-semibold text-white">37° <span class="text-white/40 font-normal">/ 21°</span></span>
+                    </div>
+                    <div class="flex items-center justify-between bg-white/5 rounded-2xl px-4 py-3">
+                        <span class="text-sm font-semibold w-10">Wed</span>
+                        <span class="text-xl mx-2">☀️</span>
+                        <span class="text-sm text-white/60 flex-1 ml-2">Sunny</span>
+                        <span class="text-sm font-semibold text-white">37° <span class="text-white/40 font-normal">/ 21°</span></span>
+                    </div>
+                    <div class="flex items-center justify-between bg-white/5 rounded-2xl px-4 py-3">
+                        <span class="text-sm font-semibold w-10">Thu</span>
+                        <span class="text-xl mx-2">⛅</span>
+                        <span class="text-sm text-white/60 flex-1 ml-2">Cloudy</span>
+                        <span class="text-sm font-semibold text-white">37° <span class="text-white/40 font-normal">/ 21°</span></span>
+                    </div>
+                    <div class="flex items-center justify-between bg-white/5 rounded-2xl px-4 py-3">
+                        <span class="text-sm font-semibold w-10">Fri</span>
+                        <span class="text-xl mx-2">🌥️</span>
+                        <span class="text-sm text-white/60 flex-1 ml-2">Cloudy</span>
+                        <span class="text-sm font-semibold text-white">37° <span class="text-white/40 font-normal">/ 21°</span></span>
+                    </div>
+                    <div class="flex items-center justify-between bg-white/5 rounded-2xl px-4 py-3">
+                        <span class="text-sm font-semibold w-10">Sat</span>
+                        <span class="text-xl mx-2">🌧️</span>
+                        <span class="text-sm text-white/60 flex-1 ml-2">Rainy</span>
+                        <span class="text-sm font-semibold text-white">37° <span class="text-white/40 font-normal">/ 21°</span></span>
+                    </div>
+                    <div class="flex items-center justify-between bg-white/5 rounded-2xl px-4 py-3">
+                        <span class="text-sm font-semibold w-10">Sun</span>
+                        <span class="text-xl mx-2">⛈️</span>
+                        <span class="text-sm text-white/60 flex-1 ml-2">Storm</span>
+                        <span class="text-sm font-semibold text-white">37° <span class="text-white/40 font-normal">/ 21°</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+Last login: Mon Mar 16 13:00:37 on ttys008
+Nests-iMac-84:~ student$ cd documents
+Nests-iMac-84:documents student$ otach 10a
+-bash: otach: command not found
+Nests-iMac-84:documents student$ cd mkdir 10a
+-bash: cd: mkdir: No such file or directorNests-iMac-84:documents student$ mkdir 10
+Nests-iMac-84:documents student$ cd 10a
+-bash: cd: 10a: No such file or directory
+Nests-iMac-84:documents student$ mkdir 10a
+Nests-iMac-84:documents student$ cd 10a
+Nests-iMac-84:10a student$ touch frontend
+Nests-iMac-84:10a student$ mkdir backend
+Nests-iMac-84:10a student$ rm -rf frontend
+Nests-iMac-84:10a student$ cd backend
+Nests-iMac-84:backend student$ mv backend frontend
+mv: rename backend to frontend: No such file or directory
+Nests-iMac-84:backend student$ mv backend
+usage: mv [-f | -i | -n] [-v] source target
+       mv [-f | -i | -n] [-v] source ... directory
+Nests-iMac-84:backend student$ mv backend frontend
+mv: rename backend to frontend: No such file or directory
+Nests-iMac-84:backend student$ cd 10a
+-bash: cd: 10a: No such file or directory
+Nests-iMac-84:backend student$ mkdir 10a
+Nests-iMac-84:backend student$ mv backend
+usage: mv [-f | -i | -n] [-v] source target
+       mv [-f | -i | -n] [-v] source ... directory
+Nests-iMac-84:backend student$ mv backend frontend1
+mv: rename backend to frontend1: No such file or directory
+Nests-iMac-84:backend student$ mv backend frontend1
+mv: rename backend to frontend1: No such file or directory
+Nests-iMac-84:backend student$ mv backend1 front end
+usage: mv [-f | -i | -n] [-v] source target
+       mv [-f | -i | -n] [-v] source ... directory
+Nests-iMac-84:backend student$ rm -rf
+Nests-iMac-84:backend student$ cd backend
+-bash: cd: backend: No such file or directory
+Nests-iMac-84:backend student$ cd 10a
+Nests-iMac-84:10a student$ mv backend frontend
+mv: rename backend to frontend: No such file or directory
+Nests-iMac-84:10a student$ mkdir 1
+Nests-iMac-84:10a student$ mkdir 2
+Nests-iMac-84:10a student$ mkdir 3
+Nests-iMac-84:10a student$ mkdir 4
+Nests-iMac-84:10a student$ mkdir 5
+Nests-iMac-84:10a student$ nano 5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+l
+l
+
+
